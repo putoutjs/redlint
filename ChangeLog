@@ -1,3 +1,13 @@
+2026.12.22, v6.9.3
+
+feature:
+- e4c38ed redlint: ora v10.0.0
+- 3117649 redlint: eslint-plugin-putout v32.1.0
+- ce0aa6b redlint: chalk v6.0.1
+- 7fb4bcb redlint: @putout/test v16.0.0
+- 1ef40b0 redlint: @putout/plugin-nodejs v22.0.1
+- 739ae5c redlint: @putout/plugin-eslint v16.0.0
+
 2026.06.09, v6.9.2
 
 feature:
