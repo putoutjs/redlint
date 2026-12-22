@@ -46,7 +46,7 @@
     "@putout/formatter-dump": "^7.0.0",
     "@putout/operator-filesystem": "^11.0.0",
     "@putout/operator-json": "^3.1.0",
-    "@putout/plugin-eslint": "^15.0.0",
+    "@putout/plugin-eslint": "^16.0.0",
     "@putout/plugin-filesystem": "^13.0.0",
     "@putout/plugin-nodejs": "^21.0.0",
     "@putout/plugin-react": "^4.0.1",
