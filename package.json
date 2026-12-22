@@ -78,7 +78,7 @@
     "@putout/test": "^16.0.0",
     "@supertape/operator-strip": "^1.0.0",
     "eslint": "^10.0.0",
-    "eslint-plugin-putout": "^31.0.0",
+    "eslint-plugin-putout": "^32.1.0",
     "just-kebab-case": "^4.2.0",
     "madrun": "^13.0.0",
     "nodemon": "^3.0.1",
